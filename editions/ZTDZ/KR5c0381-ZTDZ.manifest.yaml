@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0381/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0381/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大明御製玄教樂章
+  date: '2015-08-29 00:59:01.106554'
+  source:
+    repository: kanripo
+    path: KR5c0381
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0381_000-ZTDZ.yaml, hash: 'sha256:36695ce605ad2d61924fed9c98b73998d74ee5800fbe27cea1a6d9d2a969b69f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0381_000-ZTDZ.markers.yaml, hash: 'sha256:b81a4fa68f8f7c422975837b2e45ed14cf755cc0957940c7b411cfaa3a68750b'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0381_SJB_000-190858b
+    span:
+    - body
+    - 0
+    - 2285
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:9af9a2ef597825e9a295ce38bbaca1dae6381b6409818b6d30bd8e4db487cfb4
